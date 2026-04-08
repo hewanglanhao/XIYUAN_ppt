@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>核心模块二：多智能体与MCP工具集成</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&family=Noto+Serif+SC:wght@400;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<style type="text/tailwindcss">
+@layer utilities {
+.ppt-slide {
+@apply relative w-[1280px] min-h-[720px] mx-auto box-border
+}
+}
+</style>
+<style>body {
+    font-family: "Noto Sans SC", sans-serif;
+    background: #f5f5f5
+    }
+.title-font {
+    font-family: "Noto Serif SC", serif
+    }</style>
+<style>.material-icons {
+    width: 1em
+    }</style><style>.material-icons {
+    direction: rtl
+    }</style></head>
+<body>
+<div class="ppt-slide flex flex-col" style="background: #FEFEFE">
+<div style="height: 85px;
+padding: 0 70px;
+display: flex;
+align-items: center;
+border-bottom: 3px solid #1284BA; flex-shrink: 0">
+<h1 class="title-font text-4xl font-bold" style="color: #1284BA">核心模块二：多智能体与MCP工具集成</h1>
+</div>
+
+<div class="flex-grow flex" style="padding: 40px 70px">
+<div class="w-2/5 pr-10 flex flex-col justify-center">
+<div class="mb-8">
+<div class="flex items-center gap-3 mb-5">
+<i class="material-icons" style="font-size: 32px;
+color: #1284BA">hub</i>
+<h2 class="text-2xl font-bold" style="color: #1284BA">多智能体分工</h2>
+</div>
+<div class="space-y-3">
+<div class="p-3 rounded-lg" style="background: rgba(18, 132, 186, 0.05);
+border-left: 4px solid #1284BA">
+<div class="flex items-center gap-2 mb-1">
+<i class="material-icons" style="font-size: 22px;
+color: #FF862F">question_answer</i>
+<h3 class="text-lg font-bold" style="color: #333">问答智能体</h3>
+</div>
+<p class="text-base" style="color: #666">负责启发式解答</p>
+</div>
+
+<div class="p-3 rounded-lg" style="background: rgba(18, 132, 186, 0.05);
+border-left: 4px solid #1284BA">
+<div class="flex items-center gap-2 mb-1">
+<i class="material-icons" style="font-size: 22px;
+color: #FF862F">code</i>
+<h3 class="text-lg font-bold" style="color: #333">代码评审智能体</h3>
+</div>
+<p class="text-base" style="color: #666">语法、风格、逻辑并行评审</p>
+</div>
+
+<div class="p-3 rounded-lg" style="background: rgba(18, 132, 186, 0.05);
+border-left: 4px solid #1284BA">
+<div class="flex items-center gap-2 mb-1">
+<i class="material-icons" style="font-size: 22px;
+color: #FF862F">create</i>
+<h3 class="text-lg font-bold" style="color: #333">习题生成智能体</h3>
+</div>
+<p class="text-base" style="color: #666">生成个性化练习与解析</p>
+</div>
+</div>
+</div>
+
+<div>
+<div class="flex items-center gap-3 mb-5">
+<i class="material-icons" style="font-size: 32px;
+color: #1284BA">extension</i>
+<h2 class="text-2xl font-bold" style="color: #1284BA">MCP集成能力</h2>
+</div>
+<div class="grid grid-cols-2 gap-2">
+<div class="flex items-center gap-2 p-2 rounded" style="background: rgba(18, 132, 186, 0.05)">
+<i class="material-icons" style="font-size: 20px;
+color: #1284BA">terminal</i>
+<span class="text-base" style="color: #333">代码执行沙箱</span>
+</div>
+<div class="flex items-center gap-2 p-2 rounded" style="background: rgba(18, 132, 186, 0.05)">
+<i class="material-icons" style="font-size: 20px;
+color: #1284BA">search</i>
+<span class="text-base" style="color: #333">GraphRAG检索</span>
+</div>
+<div class="flex items-center gap-2 p-2 rounded" style="background: rgba(18, 132, 186, 0.05)">
+<i class="material-icons" style="font-size: 20px;
+color: #1284BA">account_tree</i>
+<span class="text-base" style="color: #333">知识图谱接口</span>
+</div>
+<div class="flex items-center gap-2 p-2 rounded" style="background: rgba(18, 132, 186, 0.05)">
+<i class="material-icons" style="font-size: 20px;
+color: #1284BA">person</i>
+<span class="text-base" style="color: #333">用户画像插件</span>
+</div>
+<div class="flex items-center gap-2 p-2 rounded" style="background: rgba(18, 132, 186, 0.05)">
+<i class="material-icons" style="font-size: 20px;
+color: #1284BA">video_library</i>
+<span class="text-base" style="color: #333">视频资源接口</span>
+</div>
+<div class="flex items-center gap-2 p-2 rounded" style="background: rgba(18, 132, 186, 0.05)">
+<i class="material-icons" style="font-size: 20px;
+color: #1284BA">animation</i>
+<span class="text-base" style="color: #333">动画生成器</span>
+</div>
+</div>
+</div>
+</div>
+
+<div class="w-3/5 pl-10 flex flex-col justify-center" style="border-left: 2px solid rgba(18, 132, 186, 0.15)">
+<div class="text-center">
+<div class="mb-4 flex items-center justify-center gap-3">
+<i class="material-icons" style="font-size: 28px;
+color: #1284BA">code</i>
+<h3 class="text-xl font-bold" style="color: #1284BA">代码评审界面展示</h3>
+</div>
+<div class="rounded-lg overflow-hidden shadow-xl" style="border: 3px solid #1284BA">
+<img alt="代码评审界面" class="w-full h-auto" src="../resource/image-5.png" style="max-height: 480px;
+object-fit: contain"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

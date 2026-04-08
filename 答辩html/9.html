@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>核心模块四：教学护栏与全流程闭环</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&family=Noto+Serif+SC:wght@400;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<style type="text/tailwindcss">
+@layer utilities {
+.ppt-slide {
+@apply relative w-[1280px] min-h-[720px] mx-auto box-border
+}
+}
+</style>
+<style>body {
+    font-family: "Noto Sans SC", sans-serif;
+    background: #f5f5f5
+    }
+.title-font {
+    font-family: "Noto Serif SC", serif
+    }</style>
+<style>.material-icons {
+    width: 1em
+    }</style><style>.material-icons {
+    direction: rtl
+    }</style></head>
+<body>
+<div class="ppt-slide flex flex-col" style="background: #FEFEFE">
+<div style="height: 85px;
+padding: 0 70px;
+display: flex;
+align-items: center;
+border-bottom: 3px solid #1284BA; flex-shrink: 0">
+<h1 class="title-font text-4xl font-bold" style="color: #1284BA">核心模块四：教学护栏与全流程闭环</h1>
+</div>
+
+<div class="flex-grow flex" style="padding: 45px 70px">
+<div class="w-2/5 pr-12 flex flex-col justify-center">
+<div class="flex items-center gap-3 mb-5">
+<i class="material-icons" style="font-size: 32px;
+color: #1284BA">shield</i>
+<h2 class="text-2xl font-bold" style="color: #1284BA">教学护栏机制</h2>
+</div>
+
+<div class="space-y-4">
+<div class="p-4 rounded-lg" style="background: rgba(18, 132, 186, 0.05);
+border-left: 4px solid #FF862F">
+<div class="flex items-center gap-2 mb-2">
+<i class="material-icons" style="font-size: 24px;
+color: #FF862F">block</i>
+<h3 class="text-xl font-bold" style="color: #333">提示词约束</h3>
+</div>
+<p class="text-lg pl-8" style="color: #666">禁止直接输出完整可运行代码</p>
+</div>
+
+<div class="p-4 rounded-lg" style="background: rgba(18, 132, 186, 0.05);
+border-left: 4px solid #FF862F">
+<div class="flex items-center gap-2 mb-2">
+<i class="material-icons" style="font-size: 24px;
+color: #FF862F">security</i>
+<h3 class="text-xl font-bold" style="color: #333">工作流拦截</h3>
+</div>
+<p class="text-lg pl-8" style="color: #666">识别并拦截违规输出</p>
+</div>
+
+<div class="p-4 rounded-lg" style="background: rgba(18, 132, 186, 0.05);
+border-left: 4px solid #FF862F">
+<div class="flex items-center gap-2 mb-2">
+<i class="material-icons" style="font-size: 24px;
+color: #FF862F">lightbulb</i>
+<h3 class="text-xl font-bold" style="color: #333">引导方式</h3>
+</div>
+<div class="pl-8 space-y-1">
+<div class="flex items-center gap-2">
+<div class="w-1.5 h-1.5 rounded-full" style="background: #1284BA"></div>
+<p class="text-lg" style="color: #666">分步提示</p>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-1.5 h-1.5 rounded-full" style="background: #1284BA"></div>
+<p class="text-lg" style="color: #666">思路拆解</p>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-1.5 h-1.5 rounded-full" style="background: #1284BA"></div>
+<p class="text-lg" style="color: #666">苏格拉底式提问</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="w-3/5 pl-12 flex flex-col justify-center" style="border-left: 2px solid rgba(18, 132, 186, 0.15)">
+<div class="flex items-center gap-3 mb-5">
+<i class="material-icons" style="font-size: 32px;
+color: #1284BA">sync</i>
+<h2 class="text-2xl font-bold" style="color: #1284BA">教学闭环流程</h2>
+</div>
+
+<div class="relative">
+<div class="grid grid-cols-2 gap-4">
+<div class="flex items-start gap-3 p-3 rounded-lg" style="background: rgba(18, 132, 186, 0.08)">
+<div class="w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0" style="background: #1284BA">
+<span class="text-xl font-bold" style="color: #FEFEFE">1</span>
+</div>
+<div>
+<h3 class="text-lg font-bold mb-1" style="color: #333">学生提问</h3>
+<p class="text-base" style="color: #666">提出学习疑问</p>
+</div>
+</div>
+
+<div class="flex items-start gap-3 p-3 rounded-lg" style="background: rgba(18, 132, 186, 0.08)">
+<div class="w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0" style="background: #1284BA">
+<span class="text-xl font-bold" style="color: #FEFEFE">2</span>
+</div>
+<div>
+<h3 class="text-lg font-bold mb-1" style="color: #333">AI启发式回复</h3>
+<p class="text-base" style="color: #666">智能引导解答</p>
+</div>
+</div>
+
+<div class="flex items-start gap-3 p-3 rounded-lg" style="background: rgba(18, 132, 186, 0.08)">
+<div class="w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0" style="background: #1284BA">
+<span class="text-xl font-bold" style="color: #FEFEFE">3</span>
+</div>
+<div>
+<h3 class="text-lg font-bold mb-1" style="color: #333">练习巩固</h3>
+<p class="text-base" style="color: #666">针对性练习</p>
+</div>
+</div>
+
+<div class="flex items-start gap-3 p-3 rounded-lg" style="background: rgba(18, 132, 186, 0.08)">
+<div class="w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0" style="background: #1284BA">
+<span class="text-xl font-bold" style="color: #FEFEFE">4</span>
+</div>
+<div>
+<h3 class="text-lg font-bold mb-1" style="color: #333">自动评估反馈</h3>
+<p class="text-base" style="color: #666">智能评测反馈</p>
+</div>
+</div>
+
+<div class="flex items-start gap-3 p-3 rounded-lg" style="background: rgba(18, 132, 186, 0.08)">
+<div class="w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0" style="background: #1284BA">
+<span class="text-xl font-bold" style="color: #FEFEFE">5</span>
+</div>
+<div>
+<h3 class="text-lg font-bold mb-1" style="color: #333">知识状态更新</h3>
+<p class="text-base" style="color: #666">DKT动态追踪</p>
+</div>
+</div>
+
+<div class="flex items-start gap-3 p-3 rounded-lg" style="background: rgba(255, 134, 47, 0.15);
+border: 2px solid #FF862F">
+<div class="w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0" style="background: #FF862F">
+<span class="text-xl font-bold" style="color: #FEFEFE">6</span>
+</div>
+<div>
+<h3 class="text-lg font-bold mb-1" style="color: #333">教师教学优化</h3>
+<p class="text-base" style="color: #666">基于学情调整策略</p>
+</div>
+</div>
+</div>
+
+<div class="mt-5 p-4 rounded-lg text-center" style="background: rgba(18, 132, 186, 0.08)">
+<p class="text-lg font-bold" style="color: #1284BA">
+<i class="material-icons" style="font-size: 20px;
+vertical-align: middle">autorenew</i>
+形成完整的教学闭环，持续优化学习效果
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

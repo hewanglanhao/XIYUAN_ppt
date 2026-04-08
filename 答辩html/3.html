@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>项目目标与关键技术方案</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&family=Noto+Serif+SC:wght@400;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<style type="text/tailwindcss">
+@layer utilities {
+.ppt-slide {
+@apply relative w-[1280px] min-h-[720px] mx-auto box-border
+}
+}
+</style>
+<style>body {
+    font-family: "Noto Sans SC", sans-serif;
+    background: #f5f5f5
+    }
+.title-font {
+    font-family: "Noto Serif SC", serif
+    }</style>
+<style>.material-icons {
+    width: 1em
+    }</style><style>.material-icons {
+    direction: rtl
+    }</style></head>
+<body>
+<div class="ppt-slide flex flex-col" style="background: #FEFEFE">
+<div style="height: 85px;
+padding: 0 70px;
+display: flex;
+align-items: center;
+border-bottom: 3px solid #1284BA; flex-shrink: 0">
+<h1 class="title-font text-4xl font-bold" style="color: #1284BA">项目目标与关键技术方案</h1>
+</div>
+
+<div class="flex-grow flex" style="min-height: 635px">
+<div class="w-1/2 flex flex-col justify-center" style="padding: 50px 50px 50px 70px;
+background: rgba(18, 132, 186, 0.03)">
+<div class="flex items-center gap-3 mb-8">
+<i class="material-icons" style="font-size: 36px;
+color: #1284BA">flag</i>
+<h2 class="text-3xl font-bold" style="color: #1284BA">项目目标</h2>
+</div>
+
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-lg flex items-center justify-center" style="background: #1284BA">
+<i class="material-icons" style="font-size: 24px;
+color: #FEFEFE">psychology</i>
+</div>
+<div>
+<h3 class="text-xl font-bold mb-2" style="color: #333">构建智能辅助平台</h3>
+<p class="text-lg" style="color: #666">适配程序设计教学场景</p>
+</div>
+</div>
+
+<div class="flex items-start gap-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-lg flex items-center justify-center" style="background: #1284BA">
+<i class="material-icons" style="font-size: 24px;
+color: #FEFEFE">sync</i>
+</div>
+<div>
+<h3 class="text-xl font-bold mb-2" style="color: #333">建立学习闭环</h3>
+<p class="text-lg" style="color: #666">提问—回复—练习—评估—反馈</p>
+</div>
+</div>
+
+<div class="flex items-start gap-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-lg flex items-center justify-center" style="background: #1284BA">
+<i class="material-icons" style="font-size: 24px;
+color: #FEFEFE">people</i>
+</div>
+<div>
+<h3 class="text-xl font-bold mb-2" style="color: #333">双向精准支持</h3>
+<p class="text-lg" style="color: #666">学生个性化学习 + 教师精准干预</p>
+</div>
+</div>
+
+<div class="flex items-start gap-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-lg flex items-center justify-center" style="background: #1284BA">
+<i class="material-icons" style="font-size: 24px;
+color: #FEFEFE">lightbulb</i>
+</div>
+<div>
+<h3 class="text-xl font-bold mb-2" style="color: #333">培养高阶思维</h3>
+<p class="text-lg" style="color: #666">降低AI依赖，强化独立思考能力</p>
+</div>
+</div>
+</div>
+</div>
+
+<div class="w-1/2 flex flex-col justify-center" style="padding: 50px 70px 50px 50px">
+<div class="flex items-center gap-3 mb-8">
+<i class="material-icons" style="font-size: 36px;
+color: #FF862F">settings</i>
+<h2 class="text-3xl font-bold" style="color: #FF862F">关键技术方案</h2>
+</div>
+
+<div class="grid grid-cols-2 gap-5">
+<div class="p-5 rounded-lg" style="background: #FEFEFE;
+border: 2px solid #1284BA">
+<div class="flex items-center gap-2 mb-3">
+<i class="material-icons" style="font-size: 28px;
+color: #1284BA">account_tree</i>
+<h3 class="text-xl font-bold" style="color: #1284BA">GraphRAG</h3>
+</div>
+<p class="text-lg leading-relaxed" style="color: #666">知识图谱检索与内容准确性保障</p>
+</div>
+
+<div class="p-5 rounded-lg" style="background: #FEFEFE;
+border: 2px solid #1284BA">
+<div class="flex items-center gap-2 mb-3">
+<i class="material-icons" style="font-size: 28px;
+color: #1284BA">hub</i>
+<h3 class="text-xl font-bold" style="color: #1284BA">多智能体</h3>
+</div>
+<p class="text-lg leading-relaxed" style="color: #666">教学任务分工协作机制</p>
+</div>
+
+<div class="p-5 rounded-lg" style="background: #FEFEFE;
+border: 2px solid #1284BA">
+<div class="flex items-center gap-2 mb-3">
+<i class="material-icons" style="font-size: 28px;
+color: #1284BA">extension</i>
+<h3 class="text-xl font-bold" style="color: #1284BA">MCP</h3>
+</div>
+<p class="text-lg leading-relaxed" style="color: #666">多工具标准化集成接口</p>
+</div>
+
+<div class="p-5 rounded-lg" style="background: #FEFEFE;
+border: 2px solid #1284BA">
+<div class="flex items-center gap-2 mb-3">
+<i class="material-icons" style="font-size: 28px;
+color: #1284BA">timeline</i>
+<h3 class="text-xl font-bold" style="color: #1284BA">DKT</h3>
+</div>
+<p class="text-lg leading-relaxed" style="color: #666">学生知识状态动态追踪</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

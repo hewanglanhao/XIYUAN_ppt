@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>核心模块一：GraphRAG知识图谱问答</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&family=Noto+Serif+SC:wght@400;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<style type="text/tailwindcss">
+@layer utilities {
+.ppt-slide {
+@apply relative w-[1280px] min-h-[720px] mx-auto box-border
+}
+}
+</style>
+<style>body {
+    font-family: "Noto Sans SC", sans-serif;
+    background: #f5f5f5
+    }
+.title-font {
+    font-family: "Noto Serif SC", serif
+    }</style>
+<style>.material-icons {
+    width: 1em
+    }</style><style>.material-icons {
+    direction: rtl
+    }</style></head>
+<body>
+<div class="ppt-slide flex flex-col" style="background: #FEFEFE">
+<div style="height: 85px;
+padding: 0 70px;
+display: flex;
+align-items: center;
+border-bottom: 3px solid #1284BA; flex-shrink: 0">
+<h1 class="title-font text-4xl font-bold" style="color: #1284BA">核心模块一：GraphRAG知识图谱问答</h1>
+</div>
+
+<div class="flex-grow flex" style="padding: 40px 70px">
+<div class="w-2/5 pr-10 flex flex-col justify-center">
+<div class="mb-6">
+<div class="flex items-center gap-3 mb-4">
+<i class="material-icons" style="font-size: 28px;
+color: #1284BA">account_tree</i>
+<h2 class="text-2xl font-bold" style="color: #1284BA">知识图谱构建</h2>
+</div>
+<div class="pl-10">
+<p class="text-lg mb-3" style="color: #333">面向<span class="font-bold" style="color: #FF862F">C语言程序设计</span>构建教学知识图谱</p>
+<div class="flex flex-wrap gap-2 mt-3">
+<span class="px-3 py-1 rounded-full text-base" style="background: rgba(18, 132, 186, 0.1);
+color: #1284BA">概念</span>
+<span class="px-3 py-1 rounded-full text-base" style="background: rgba(18, 132, 186, 0.1);
+color: #1284BA">示例</span>
+<span class="px-3 py-1 rounded-full text-base" style="background: rgba(18, 132, 186, 0.1);
+color: #1284BA">函数</span>
+<span class="px-3 py-1 rounded-full text-base" style="background: rgba(18, 132, 186, 0.1);
+color: #1284BA">算法</span>
+<span class="px-3 py-1 rounded-full text-base" style="background: rgba(18, 132, 186, 0.1);
+color: #1284BA">错误</span>
+<span class="px-3 py-1 rounded-full text-base" style="background: rgba(18, 132, 186, 0.1);
+color: #1284BA">事件</span>
+</div>
+</div>
+</div>
+
+<div class="mb-6">
+<div class="flex items-center gap-3 mb-4">
+<i class="material-icons" style="font-size: 28px;
+color: #1284BA">search</i>
+<h2 class="text-2xl font-bold" style="color: #1284BA">GraphRAG能力</h2>
+</div>
+<div class="pl-10 space-y-2">
+<div class="flex items-center gap-2">
+<div class="w-1.5 h-1.5 rounded-full" style="background: #1284BA"></div>
+<p class="text-lg" style="color: #333">精准知识检索</p>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-1.5 h-1.5 rounded-full" style="background: #1284BA"></div>
+<p class="text-lg" style="color: #333">多跳关联检索</p>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-1.5 h-1.5 rounded-full" style="background: #1284BA"></div>
+<p class="text-lg" style="color: #333">同义词/口语化适配</p>
+</div>
+</div>
+</div>
+
+<div>
+<div class="flex items-center gap-3 mb-4">
+<i class="material-icons" style="font-size: 28px;
+color: #1284BA">psychology</i>
+<h2 class="text-2xl font-bold" style="color: #1284BA">启发式输出</h2>
+</div>
+<div class="pl-10 space-y-2">
+<div class="flex items-center gap-2">
+<div class="w-1.5 h-1.5 rounded-full" style="background: #1284BA"></div>
+<p class="text-lg" style="color: #333">启发式解释</p>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-1.5 h-1.5 rounded-full" style="background: #1284BA"></div>
+<p class="text-lg" style="color: #333">知识点拓扑</p>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-1.5 h-1.5 rounded-full" style="background: #1284BA"></div>
+<p class="text-lg" style="color: #333">学习资源推荐</p>
+</div>
+</div>
+</div>
+</div>
+
+<div class="w-3/5 pl-10 flex flex-col justify-center" style="border-left: 2px solid rgba(18, 132, 186, 0.15)">
+<h3 class="text-xl font-bold mb-4 text-center" style="color: #1284BA">功能展示</h3>
+<div class="grid grid-cols-[1.35fr_1fr] gap-3" style="height: 470px">
+<div class="flex flex-col gap-3">
+<div class="rounded-lg overflow-hidden shadow-lg" style="border: 2px solid #1284BA; height: 228px">
+<img alt="问答回复" class="w-full h-full" src="../resource/image-2.png" style="object-fit: contain;
+background: #f8f9fa"/>
+</div>
+<div class="rounded-lg overflow-hidden shadow-lg" style="border: 2px solid #1284BA; height: 228px">
+<img alt="推荐学习资源" class="w-full h-full" src="../resource/image-3.png" style="object-fit: contain;
+background: #f8f9fa"/>
+</div>
+</div>
+<div class="rounded-lg overflow-hidden shadow-lg" style="border: 2px solid #1284BA">
+<img alt="知识点拓扑" class="w-full h-full" src="../resource/image-4.png" style="object-fit: contain;
+background: #f8f9fa"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>
